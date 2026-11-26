@@ -1,9 +1,9 @@
 ---
 layout: default
-title: AXID Lab
+title: AX-ID Lab
 description: 데이터와 현장의 문제를 연결해 책임 있는 디지털 혁신을 연구하는 AXID Lab
 ---
-# AXID Lab
+# AX-ID Lab
 
 ### 강송희 교수 · Professor Dr. Songhee Kang  
 
@@ -19,15 +19,15 @@ description: 데이터와 현장의 문제를 연결해 책임 있는 디지털 
 
 ---
 
-## 1. AXID Lab · 연구실 소개 {#about}
+## 1. AX-ID Lab · 연구실 소개 {#about}
 
-**AXID Lab** studies how emerging digital technologies, data, and AI reorganize decision-making, responsibility, risk, and field-driven innovation across organizations and institutions.
+**AX-ID Lab** studies how emerging digital technologies, data, and AI reorganize decision-making, responsibility, risk, and field-driven innovation across organizations and institutions.
 
-**AXID Lab**은 디지털 기술, 데이터, AI가 조직과 제도 안에서 의사결정, 책임, 리스크, 현장 중심 혁신을 어떻게 재구성하는지 연구합니다.
+**AX-ID Lab**은 디지털 기술, 데이터, AI가 조직과 제도 안에서 의사결정, 책임, 리스크, 현장 중심 혁신을 어떻게 재구성하는지 연구합니다.
 
-AXID Lab connects data with field problems to create practical business value and responsible transformation.
+AX-ID Lab connects data with field problems to create practical business value and responsible transformation.
 
-AXID Lab은 데이터와 현장의 문제를 연결하여 실질적인 비즈니스 가치와 책임 있는 전환을 만들어가는 연구실입니다.
+AX-ID Lab은 데이터와 현장의 문제를 연결하여 실질적인 비즈니스 가치와 책임 있는 전환을 만들어가는 연구실입니다.
 
 ![Research Focus](https://img.shields.io/badge/Research-Focus-00897B?style=flat-square)
 
